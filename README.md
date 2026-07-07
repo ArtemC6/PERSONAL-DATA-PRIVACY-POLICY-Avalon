@@ -1,8 +1,5 @@
 # PERSONAL-DATA-PRIVACY-POLICY-Avalon
 
-
-# PERSONAL DATA PRIVACY POLICY
-
 2026
 
 ## General provisions
